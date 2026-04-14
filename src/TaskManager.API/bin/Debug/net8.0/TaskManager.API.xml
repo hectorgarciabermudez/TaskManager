@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>TaskManager.API</name>
+    </assembly>
+    <members>
+        <member name="T:TaskManager.API.Controllers.TasksController">
+            <summary>
+            RESTful controller for task management operations.
+            </summary>
+        </member>
+        <member name="M:TaskManager.API.Controllers.TasksController.GetAll(System.Nullable{TaskManager.Domain.Enums.TaskItemStatus},System.Nullable{System.DateTime})">
+            <summary>Returns all tasks, optionally filtered by status and/or due date.</summary>
+        </member>
+        <member name="M:TaskManager.API.Controllers.TasksController.GetById(System.Guid)">
+            <summary>Returns a specific task by its ID.</summary>
+        </member>
+        <member name="M:TaskManager.API.Controllers.TasksController.Create(TaskManager.Application.DTOs.CreateTaskDto)">
+            <summary>Creates a new task.</summary>
+        </member>
+        <member name="M:TaskManager.API.Controllers.TasksController.Update(System.Guid,TaskManager.Application.DTOs.UpdateTaskDto)">
+            <summary>Updates an existing task.</summary>
+        </member>
+        <member name="M:TaskManager.API.Controllers.TasksController.Delete(System.Guid)">
+            <summary>Deletes a task by its ID.</summary>
+        </member>
+        <member name="T:TaskManager.API.Extensions.ServiceCollectionExtensions">
+            <summary>
+            Extension methods for IServiceCollection to keep Program.cs clean.
+            Follows OCP: open for extension, closed for modification.
+            </summary>
+        </member>
+        <member name="T:TaskManager.API.Middleware.ExceptionHandlingMiddleware">
+            <summary>
+            Global exception handling middleware.
+            Catches unhandled exceptions and returns structured JSON error responses.
+            </summary>
+        </member>
+    </members>
+</doc>
